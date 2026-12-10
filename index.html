@@ -29,7 +29,9 @@
     .wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
     header { background: var(--white); border-bottom: 1px solid #e8ebf0; }
     .topbar { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 22px; }
-    .brands { display: flex; align-items: center; gap: 22px; }\n.logo-faax { display: block; width: 190px; height: 64px; object-fit: contain; }\n.logo-bless { display: block; width: 175px; height: 78px; object-fit: contain; }
+    .brands { display: flex; align-items: center; gap: 14px; }
+.logo-faax { display: block; width: 150px; height: 58px; object-fit: contain; padding: 7px 10px; background: #111827; border-radius: 10px; }
+.logo-bless { display: block; width: 150px; height: 58px; object-fit: contain; padding: 5px 10px; background: #fff; border: 1px solid #e5e9ef; border-radius: 10px; }
     .brand-faax { font-weight: 950; font-size: 34px; letter-spacing: -2px; color: #111; line-height: 1; }
     .brand-faax .a { color: var(--red); }
     .brand-faax small { display: block; font-size: 10px; letter-spacing: 5px; font-weight: 650; text-align: center; margin-top: 5px; }
@@ -54,10 +56,7 @@
     .hero-note { display: block; color: #b9c7d8; font-size: 12px; margin-top: 13px; }
     .visual { min-height: 355px; position: relative; display: grid; place-items: center; }
     .visual-card { width: min(100%, 440px); border: 1px solid rgba(255,255,255,.25); border-radius: 28px; padding: 24px; background: linear-gradient(145deg, rgba(255,255,255,.16), rgba(255,255,255,.05)); backdrop-filter: blur(8px); box-shadow: 0 25px 70px rgba(0,0,0,.25); }
-    .visual-house { height: 175px; border-radius: 19px; background: linear-gradient(180deg, rgba(15,29,47,.04), rgba(15,29,47,.25)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1100&q=85') center/cover; position: relative; }
-    .visual-car { position: absolute; right: -13px; bottom: 12px; width: 52%; height: 78px; border-radius: 50% 35% 18% 18%; background: linear-gradient(160deg,#f9fbff,#aeb9c8); box-shadow: 0 16px 20px rgba(0,0,0,.25); border-bottom: 8px solid #344052; }
-    .visual-car:before, .visual-car:after { content: ""; position: absolute; bottom: -16px; width: 34px; height: 34px; border-radius: 50%; background: #172033; border: 6px solid #aeb9c8; }
-    .visual-car:before { left: 17%; } .visual-car:after { right: 14%; }
+    .visual-house { height: 205px; border-radius: 19px; background: linear-gradient(180deg, rgba(15,29,47,.02), rgba(15,29,47,.18)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1100&q=85') center/cover; position: relative; }
     .visual-caption { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 18px; color: white; }
     .visual-caption strong { font-size: 18px; }
     .shield { width: 45px; height: 45px; border-radius: 14px; display: grid; place-items: center; color: #142943; background: #ffcf39; font-size: 23px; }
@@ -85,13 +84,16 @@
     footer strong { color: white; }
     @media (max-width: 760px) {
       .topbar { padding: 17px 0; flex-wrap: wrap; }
-      .brands { gap: 13px; }
+      .brands { gap: 10px; }
+      .logo-faax { width: 122px; height: 46px; padding: 5px 7px; }
+      .logo-bless { width: 122px; height: 46px; padding: 4px 7px; }
       .brand-faax { font-size: 27px; }
       .bless { font-size: 20px; }
       .nav-cta { width: 100%; text-align: center; }
       .hero { padding: 55px 0 48px; }
       .hero-grid { grid-template-columns: 1fr; gap: 20px; }
       .visual { min-height: 285px; }
+      .visual-house { height: 175px; }
       .visual-card { max-width: 390px; }
       .cards { grid-template-columns: 1fr; }
       section { padding: 56px 0; }
@@ -104,9 +106,9 @@
   <header>
     <div class="wrap topbar">
       <div class="brands" aria-label="FAAX Imóveis e BlessCorr">
-        <img class="logo-faax" src="assets/faax-logo.webp" alt="FAAX Imóveis">
+        <img class="logo-faax" src="assets/faax-logo-trim.webp" alt="FAAX Imóveis">
         <div class="brand-divider"></div>
-        <img class="logo-bless" src="assets/blesscorr-logo.webp" alt="BlessCorr">
+        <img class="logo-bless" src="assets/blesscorr-logo-trim.webp" alt="BlessCorr">
       </div>
       <a class="nav-cta" href="#cotacao">FAZER COTAÇÃO</a>
     </div>
@@ -124,8 +126,8 @@
         </div>
         <div class="visual" aria-label="Imagem ilustrativa de uma casa e um carro">
           <div class="visual-card">
-            <div class="visual-house"><div class="visual-car"></div></div>
-            <div class="visual-caption"><strong>Mais tranquilidade para o seu dia a dia.</strong><span class="shield">✓</span></div>
+            <div class="visual-house"></div>
+            <div class="visual-caption"><strong>Proteção para sua casa e seu veículo.</strong><span class="shield">✓</span></div>
           </div>
         </div>
       </div>
